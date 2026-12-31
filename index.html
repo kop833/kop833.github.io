@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="JACK AI LABS - AI assistants, software and technology projects.">
+<title>JACK AI LABS | Future of Technology</title>
+
+<style>
+:root {
+  --bg: #050b18;
+  --panel: #101d32;
+  --blue: #00d9ff;
+  --text: #edf5ff;
+  --muted: #a7b7cc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background: #081326;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #183c58;
+}
+
+.logo {
+  color: var(--blue);
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--blue);
+}
+
+.hero {
+  text-align: center;
+  padding: 110px 20px;
+  background: radial-gradient(
+    ellipse at center,
+    #123759 0%,
+    #050b18 75%
+  );
+}
+
+.badge {
+  color: #73e8ff;
+  border: 1px solid #246b87;
+  border-radius: 30px;
+  padding: 8px 18px;
+  display: inline-block;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 75px);
+  color: var(--blue);
+  margin: 25px 0 10px;
+  text-shadow: 0 0 35px #007caa;
+}
+
+.hero h2 {
+  font-size: clamp(18px, 3vw, 26px);
+  font-weight: normal;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 20px auto 35px;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: #00121c;
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #75ecff;
+}
+
+section {
+  padding: 70px 7%;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--blue);
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 260px), 1fr)
+  );
+  gap: 24px;
+}
+
+.card {
+  background: var(--panel);
+  padding: 30px;
+  border: 1px solid #20405c;
+  border-radius: 16px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--blue);
+}
+
+.card h3 {
+  color: var(--blue);
+}
+
+.card p {
+  color: var(--muted);
+}
+
+.status {
+  display: inline-block;
+  background: #173e38;
+  color: #73ffcb;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.coming {
+  display: inline-block;
+  padding: 11px 18px;
+  background: #25364b;
+  border-radius: 8px;
+  color: #d4e2f3;
+  font-size: 14px;
+}
+
+.about {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+  color: var(--muted);
+}
+
+footer {
+  background: #081326;
+  text-align: center;
+  padding: 30px 15px;
+  color: var(--muted);
+  border-top: 1px solid #183c58;
+}
+
+footer strong {
+  color: var(--blue);
+}
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 75px 18px;
+  }
+
+  section {
+    padding: 50px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">JACK AI LABS</div>
+
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#jarvis">JARVIS</a>
+    <a href="#software">Software</a>
+    <a href="#projects">Projects</a>
+    <a href="#updates">Updates</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <span class="badge">WELCOME TO THE FUTURE</span>
+
+  <h1>JACK AI LABS</h1>
+
+  <h2>Imagine. Innovate. Create.</h2>
+
+  <p>
+    Exploring artificial intelligence, intelligent
+    assistants, powerful software and innovative
+    technology projects.
+  </p>
+
+  <a class="btn" href="#jarvis">
+    EXPLORE JARVIS AI
+  </a>
+</section>
+
+<section id="jarvis">
+  <h2 class="section-title">J.A.R.V.I.S AI</h2>
+
+  <p class="section-subtitle">
+    Your Personal Intelligent Assistant
+  </p>
+
+  <div class="grid">
+
+    <article class="card">
+      <h3>🤖 JARVIS Desktop</h3>
+      <span class="status">Prototype Created</span>
+
+      <p>
+        A Windows desktop assistant with a futuristic
+        interface and basic computer commands.
+      </p>
+
+      <span class="coming">
+        Public Download Coming Soon
+      </span>
+    </article>
+
+    <article class="card">
+      <h3>🧠 Intelligent AI</h3>
+      <span class="status">Planned</span>
+
+      <p>
+        Future integration of intelligent conversations,
+        personal memory and online AI capabilities.
+      </p>
+
+      <span class="coming">
+        In Development
+      </span>
+    </article>
+
+    <article class="card">
+      <h3>📱 JARVIS Mobile</h3>
+      <span class="status">Planned</span>
+
+      <p>
+        A future Android version designed for
+        convenient access on mobile devices.
+      </p>
+
+      <span class="coming">
+        Coming Soon
+      </span>
+    </article>
+
+  </div>
+</section>
+
+<section id="software">
+  <h2 class="section-title">Our Software</h2>
+
+  <p class="section-subtitle">
+    Explore applications and tools from JACK AI LABS.
+  </p>
+
+  <div class="grid">
+
+    <article class="card">
+      <h3>💻 Windows Applications</h3>
+      <p>
+        Desktop utilities and productivity tools.
+      </p>
+      <span class="coming">Coming Soon</span>
+    </article>
+
+    <article class="card">
+      <h3>📲 Android Applications</h3>
+      <p>
+        Mobile applications and future releases.
+      </p>
+      <span class="coming">Coming Soon</span>
+    </article>
+
+    <article class="card">
+      <h3>⚡ AI Tools</h3>
+      <p>
+        Experimental tools powered by AI.
+      </p>
+      <span class="coming">Coming Soon</span>
+    </article>
+
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Innovation Projects</h2>
+
+  <p class="section-subtitle">
+    Building, learning and experimenting with technology.
+  </p>
+
+  <div class="grid">
+
+    <article class="card">
+      <h3>🔬 AI Experiments</h3>
+      <p>
+        Exploring practical artificial intelligence.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>⚙️ Engineering & Technology</h3>
+      <p>
+        Creative software and engineering projects.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>🚀 Future Innovations</h3>
+      <p>
+        New ideas, experiments and upcoming projects.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<section id="updates">
+  <h2 class="section-title">Latest Updates</h2>
+
+  <div class="grid">
+
+    <article class="card">
+      <h3>JARVIS AI 2.0</h3>
+      <span class="status">Prototype</span>
+      <p>
+        Windows desktop interface created with
+        basic command support.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3>JACK AI LABS Website</h3>
+      <span class="status">Initial Version</span>
+      <p>
+        Our official website is being developed.
+        More features and downloads are planned.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About JACK AI LABS</h2>
+
+  <div class="about">
+    <p>
+      JACK AI LABS is an independent personal technology
+      project focused on learning, creating and
+      experimenting with artificial intelligence
+      and software development.
+    </p>
+
+    <p>
+      Our mission is simple:
+      turn creative ideas into useful technology.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>JACK AI LABS</strong>
+  <p>Imagine. Innovate. Create.</p>
+  <p>© 2026 JACK AI LABS. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
